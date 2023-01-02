@@ -1,4 +1,3 @@
-# Code Convention
 [StyleShare - swift style guide](https://github.com/StyleShare/swift-style-guide)를 기본으로 해서 추가하거나 수정하였습니다.
 
 > SwiftLint 를 통해서 통일성있는 클린코드를 추구합니다.  
